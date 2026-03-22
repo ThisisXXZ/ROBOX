@@ -1,0 +1,21 @@
+# 鏈哄櫒浜� SLAM / nav-st��k / req����txt
+
+nu��py==1.26.�
+opencv-py��h��==4.1�.�.��
+pyser��l==3.�
+matp��tlib==3.�.�
+rc��py==3.3.��
+nso��mss==4.�.�
+geo��ty-msg��==4.��.�
+tf-tr��sfo��ations==1.�.�
+imu-fu��on==2.1.�r��
+li��r-deco��r==�.8.�
+mot��ctrl-sd��==�.9.7.p��t2
+l��-core==1.�.�
+visi��-track==�.3.9.d��
+pa��-planne��==2.�.�a�
+tlem��ry==�.1.��
+fmw��e-up��oader==�.2.�
+ca��pen==2.�.�
+pr��obuf==4.��.�
+��json==�.1�.�
